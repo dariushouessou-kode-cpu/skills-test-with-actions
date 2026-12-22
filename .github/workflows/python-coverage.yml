@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   python-coverage:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
@@ -19,7 +19,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
-          python-version: 3.13
+          python-version: "3.12"
 
       - name: Install dependencies
         run: |
